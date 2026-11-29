@@ -1,0 +1,8 @@
+duckdb>=1.1
+pandas
+pyarrow
+matplotlib
+statsmodels
+scikit-learn
+lightgbm
+shap
