@@ -1,0 +1,7 @@
+escenario,MAE,RMSE,Sesgo,cambio_MAE_%
+"Base (todas las variables, ventana completa)",0.756,0.9737,0.0495,0.0
+Sin rezagos de 26 y 52 semanas,0.8098,1.0068,0.1342,7.1174
+Sin variables de calendario,0.7075,0.9967,0.0519,-6.4187
+Solo rezagos cortos (1-4) y artículo,0.7008,0.962,-0.0027,-7.309
+Ventana de entrenamiento de 104 semanas,0.683,0.9037,0.0819,-9.6563
+Árboles más complejos (63 hojas),0.7998,1.0072,0.0626,5.7834

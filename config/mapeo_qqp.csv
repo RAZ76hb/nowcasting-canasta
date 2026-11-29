@@ -1,0 +1,40 @@
+articulo,producto_qqp,presentacion_regex
+Tortilla de maíz,Tortilla de Maíz,^1 Kg\. Granel
+Pasta para sopa,Pasta para Sopa,^Paquete 200 Gr\.
+Galletas dulces,Galletas Dulces,.
+Pan blanco (bolillo),Pan Blanco Bolillo,^Pieza
+Pan dulce,Pan Dulce,Pieza
+Pan de caja,Pan de Caja,Rebanado Blanco
+Arroz en grano,Arroz,Gr\.|Kg\.
+Cereales de caja,Cereales,.
+Bistec de res,Carne Res,Bistec|Milanesa|Asar
+Molida de res,Carne Res,Molida
+Bistec de puerco,Carne Cerdo,Bistec|Milanesa
+Costilla y chuleta de puerco,Carne Cerdo,Chuleta|Costilla
+Chorizo y longaniza,Chorizo,.
+Chorizo y longaniza,Carne Cerdo,Longaniza
+Jamón,Jamón,.
+Pollo con hueso (pierna/muslo/pechuga),Carne Pollo,Pierna|Muslo|Pechuga con Hueso
+Pollo sin hueso,Carne Pollo,Sin Hueso|Filete|Milanesa
+Pollo entero o en piezas,Carne Pollo,Entero
+Atún enlatado,Atún,.
+Leche de vaca,Leche Pasteurizada,1 Lt\.
+Leche de vaca,Leche Ultrapasteurizada,1 Lt\.
+Queso fresco,Queso Fresco,.
+Queso Oaxaca o asadero,Queso Oaxaca,.
+Huevo,Huevo,Blanco
+Aceite vegetal,Aceite,Vegetal|Soya|Canola|Maíz|Girasol|Cártamo
+Papa,Papa,Alfa|Blanca
+Cebolla,Cebolla,^1 Kg\. Granel\. Blanca
+Chile,Chile Fresco,Jalapeño|Serrano|Poblano
+Jitomate,Jitomate,Saladette|Bola
+Frijol,Frijol,.
+Limón,Limón,.
+Manzana,Manzana,.
+Naranja,Naranja,.
+Plátano,Plátano,Tabasco
+Azúcar,Azúcar,.
+Pollo rostizado,Pollo Rostizado. Tradicional,.
+Agua embotellada,Agua Sin Gas,^Botella (1|1\.5) Lt\.$|^Garrafón
+Jugos y néctares,Jugo de Fruta,.
+Refrescos,Refresco,.

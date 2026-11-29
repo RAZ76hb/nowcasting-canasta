@@ -1,0 +1,7 @@
+regla,filas,porcentaje,decision,motivo
+Registros crudos (bronze),56591277,100.0,-,96 archivos quincenales
+Fuera de la canasta CONEVAL (no alimentos u otros productos),46013053,81.308,Excluir,El índice solo usa artículos de la canasta alimentaria urbana
+"Duplicados exactos (mismo producto, tienda, fecha y precio)",755767,7.145,Excluir,Recargas repetidas del mismo registro
+"Precio nulo, cero o fecha inválida",0,0.0,Excluir,Valor no utilizable
+Error de captura (precio > 10x o < 1/10 de la mediana semanal de su variedad),0,0.0,Excluir y marcar,Registro aislado incompatible con el resto de tiendas; las alzas generalizadas se conservan
+Registros finales (silver),9822457,17.357,-,Base para el índice

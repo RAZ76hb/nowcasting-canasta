@@ -1,0 +1,130 @@
+{
+ "periodo_eda": "2022-01-03 a 2025-09-29",
+ "semanas_eda": 194,
+ "vol_canasta_sd": 0.559,
+ "media_sem": 0.126,
+ "mediana_sem": 0.112,
+ "atipicos_registros": {
+  "n": 9351368,
+  "fuera_3x": 4808,
+  "fuera_5x": 142,
+  "fuera_10x": 0,
+  "cuantiles_ratio": [
+   0.424,
+   0.614,
+   1.0,
+   1.5,
+   2.085
+  ]
+ },
+ "supuestos": [
+  [
+   "Log índice (nivel)",
+   "ADF (H0: raíz unitaria)",
+   -1.2755,
+   0.6403
+  ],
+  [
+   "Log índice (nivel)",
+   "KPSS (H0: estacionaria)",
+   1.9299,
+   0.01
+  ],
+  [
+   "Variación semanal",
+   "ADF (H0: raíz unitaria)",
+   -4.744,
+   0.0001
+  ],
+  [
+   "Variación semanal",
+   "KPSS (H0: estacionaria)",
+   0.0897,
+   0.1
+  ],
+  [
+   "Variación semanal",
+   "Jarque-Bera (H0: normalidad)",
+   0.4954,
+   0.7806
+  ],
+  [
+   "Variación semanal",
+   "Shapiro-Wilk (H0: normalidad)",
+   0.9949,
+   0.7632
+  ],
+  [
+   "Variación semanal",
+   "Ljung-Box, 4 rezagos (H0: sin autocorrelación)",
+   9.0034,
+   0.061
+  ],
+  [
+   "Variación semanal",
+   "Ljung-Box, 52 rezagos (H0: sin autocorrelación)",
+   151.7645,
+   0.0
+  ]
+ ],
+ "corr_niveles_pearson": 0.978,
+ "corr_var_anual_pearson": 0.52,
+ "corr_var_anual_spearman": 0.496,
+ "corr_var_quinc_pearson": 0.561,
+ "corr_var_quinc_spearman": 0.568,
+ "ccf": {
+  "-6": 0.075,
+  "-5": 0.018,
+  "-4": -0.103,
+  "-3": 0.023,
+  "-2": 0.184,
+  "-1": 0.393,
+  "0": 0.561,
+  "1": 0.194,
+  "2": -0.097,
+  "3": -0.207,
+  "4": -0.24,
+  "5": -0.067,
+  "6": -0.042
+ },
+ "lag_max": 0,
+ "indice_final_region": {
+  "Centro": 131.15,
+  "Centro Norte": 129.03,
+  "Nacional": 127.65,
+  "Norte": 130.85,
+  "Sur": 125.38
+ },
+ "composicion_regional": {
+  "2022": {
+   "Centro": 56.2,
+   "Centro Norte": 16.4,
+   "Norte": 11.3,
+   "Sur": 16.0
+  },
+  "2023": {
+   "Centro": 56.3,
+   "Centro Norte": 16.3,
+   "Norte": 12.5,
+   "Sur": 14.9
+  },
+  "2024": {
+   "Centro": 54.7,
+   "Centro Norte": 16.8,
+   "Norte": 12.1,
+   "Sur": 16.5
+  },
+  "2025": {
+   "Centro": 53.5,
+   "Centro Norte": 17.4,
+   "Norte": 11.6,
+   "Sur": 17.5
+  }
+ },
+ "volatilidad": {
+  "sd_frescos": 6.297,
+  "sd_resto": 1.406,
+  "levene_W": 2978.3,
+  "levene_p": 0.0
+ }
+}

@@ -1,0 +1,9 @@
+serie,prueba,estadistico,p_valor
+Log índice (nivel),ADF (H0: raíz unitaria),-1.2755,0.6403
+Log índice (nivel),KPSS (H0: estacionaria),1.9299,0.01
+Variación semanal,ADF (H0: raíz unitaria),-4.744,0.0001
+Variación semanal,KPSS (H0: estacionaria),0.0897,0.1
+Variación semanal,Jarque-Bera (H0: normalidad),0.4954,0.7806
+Variación semanal,Shapiro-Wilk (H0: normalidad),0.9949,0.7632
+Variación semanal,"Ljung-Box, 4 rezagos (H0: sin autocorrelación)",9.0034,0.061
+Variación semanal,"Ljung-Box, 52 rezagos (H0: sin autocorrelación)",151.7645,0.0
