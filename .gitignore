@@ -1,0 +1,6 @@
+Data/
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+*.duckdb
+.tmp/
